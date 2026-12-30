@@ -39,12 +39,15 @@ after demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
+<img width="915" height="533" alt="image" src="https://github.com/user-attachments/assets/22bf0bb2-155c-4739-872e-714fa771508a" />
 
 
 # CALCULATION
-
+<img width="420" height="516" alt="image" src="https://github.com/user-attachments/assets/86244a65-ea46-431f-9113-b0ee24a039ed" />
+<img width="340" height="373" alt="image" src="https://github.com/user-attachments/assets/8f24f2c6-5121-4fe5-9b6b-e058ee2f003f" />
 
 # MODEL GRAPH
+<img width="307" height="235" alt="image" src="https://github.com/user-attachments/assets/e62f787d-0a6d-4e9e-9a6b-afcdcfaf18df" />
 
 # RESULT
-
+Thus, the DSB-SC signal was successfully generated.
